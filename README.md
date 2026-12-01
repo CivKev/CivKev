@@ -24,7 +24,7 @@ Founder of **Kemit Security**, a privacy-focused technology company building zer
 
 ### 🏠 Home lab — AmeriBrit
 
-- **Media server** — 4U, Ryzen 5 + RTX 3050 for transcoding, running Jellyfin for movies, shows, anime, music and podcasts, published through Cloudflare Tunnel + Caddy
+- **Media server** — Ryzen 5 + RTX 3050 for transcoding, running Jellyfin for movies, shows, anime, music and podcasts, published through Cloudflare Tunnel + Caddy
 - **AmeriBrit Panel** — my own management portal with a custom Jellyfin plugin. It handles user management, R2 backups, transcode analytics, readable logs, a public status page and UPS-aware shutdowns. A native iOS app with push alerts is in the works.
 - **Game server** — off-site on an OVH VPS-3, running Pterodactyl for Minecraft, FiveM and more
 - **Cloud server** — Nextcloud + Immich to replace Google Drive and Google Photos
