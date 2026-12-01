@@ -23,7 +23,6 @@ Founder of **Kemit Security**, a privacy-focused technology company building zer
 - **Tunnel service** — expose game servers and home networks without port forwarding
 
 ### 🏠 Home lab — AmeriBrit
-A 20U floor-standing rack I'm building with my best friend in the UK.
 
 - **Media server** — 4U, Ryzen 5 + RTX 3050 for transcoding, running Jellyfin for movies, shows, anime, music and podcasts, published through Cloudflare Tunnel + Caddy
 - **AmeriBrit Panel** — my own management portal with a custom Jellyfin plugin. It handles user management, R2 backups, transcode analytics, readable logs, a public status page and UPS-aware shutdowns. A native iOS app with push alerts is in the works.
